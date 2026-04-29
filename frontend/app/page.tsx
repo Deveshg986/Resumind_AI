@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
+
 export default function Page() {
   return (
     <div className="min-h-screen bg-black text-white flex flex-col items-center">
@@ -15,8 +16,8 @@ export default function Page() {
       </div>
 
       {/* Main Upload Card */}
-      <Card className="mt-20 w-[400px] bg-white/5 border border-white/10 backdrop-blur-xl shadow-xl">
-        <CardContent className="flex flex-col items-center gap-6 p-6">
+      <Card className="mt-20 w-[400px] bg-white/5 border border-white/10 backdrop-blur-xl shadow-xl card-wrapper">
+        <CardContent className="flex flex-col items-center gap-6 p-6 card-content">
 
           <h2 className="text-xl font-semibold text-amber-50">
             Upload Resume 📄
