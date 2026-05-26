@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inconsolata } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
-const inter = Inter({
+const inconsolata = Inconsolata({
   subsets: ["latin"],
 });
 
@@ -18,7 +18,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} min-h-screen bg-[#0a0a0f] text-white`}>
+      <body className={`${inconsolata.className} min-h-screen bg-[#0a0a0f] text-white`}>
 
         {/* 🌌 Soft Glow Background */}
         <div className="fixed inset-0 -z-10">
